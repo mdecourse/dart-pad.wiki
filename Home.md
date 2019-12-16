@@ -1,3 +1,7 @@
+https://dart.dev/tools/webdev
+
+pub global activate webdev
+
 git clone https://github.com/mdecourse/dart-pad
 
 cd dart-pad
